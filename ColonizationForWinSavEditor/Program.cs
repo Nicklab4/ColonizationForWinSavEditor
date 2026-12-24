@@ -456,7 +456,7 @@ namespace ColonizationForWinSavEditor
             }
             else
             {
-                coordRange = 71;
+                coordRange = 70;
                 coordString = 'Y';
             }
 
