@@ -289,12 +289,12 @@ namespace ColonizationForWinSavEditor
                     //Console.WriteLine("{0,3} - {1}", savFileArr[coordOnInfraMap],
                     //    ((TerrainInfr)savFileArr[coordOnInfraMap]).ToString());
 
-                    //    tWaterL = 0x10,    // 0001 0000,    // 10 WaterLand Такая клетка не встречается
-                    //    tArctic = 0x18,    // 0001 1000,    // 18 Arctic
-                    //    tOcean = 0x19,     // 0001 1001,    // 19 Ocean
-                    //    tSeaLan = 0x1A,    // 0001 1010,    // 1A Sea Lane
-                    //    tOceanR = 0x59     // 0101 1001,    // 59 River + Ocean
-                    //    tOceanMR = 0xD9    // 1101 1001     // D9 Major River + Ocean
+                    //    tWaterL = 0x10,    0001 0000,    10 WaterLand Такая клетка не встречается
+                    //    tArctic = 0x18,    0001 1000,    18 Arctic
+                    //    tOcean = 0x19,     0001 1001,    19 Ocean
+                    //    tSeaLan = 0x1A,    0001 1010,    1A Sea Lane
+                    //    tOceanR = 0x59     0101 1001,    59 River + Ocean
+                    //    tOceanMR = 0xD9    1101 1001     D9 Major River + Ocean
 
                     if (((TerrainType)savFileArr[coordOnTerrainMap] & TerrainType.tWaterL) == TerrainType.tWaterL)
                     {
@@ -315,19 +315,19 @@ namespace ColonizationForWinSavEditor
 
                     }
 
-                    //    tTundra = 0x00,    // 0000 0000,    // 00 Tundra
-                    //    tDesert = 0x01,    // 0000 0001,    // 01 Desert
-                    //    tPlains = 0x02,    // 0000 0010,    // 02 Plains
-                    //    tPraire = 0x03,    // 0000 0011,    // 03 Praire
-                    //    tGrass = 0x04,     // 0000 0100,    // 04 Grassland
-                    //    tSavan = 0x05,     // 0000 0101,    // 05 Savannah
-                    //    tMarsh = 0x06,     // 0000 0110,    // 06 Marsh
-                    //    tSwamp = 0x07,     // 0000 0111,    // 07 Swamp
-                    //    tForest = 0x08,    // 0000 1000,    // 08 Forest
-                    //    tHill = 0x20,      // 0010 0000,    // 20 Hill + Tundra
-                    //    tRiver = 0x40,     // 0100 0000,    // 40 River + Tundra
-                    //    tMount = 0xA0,     // 1010 0000,    // A0 Mountain + Tundra
-                    //    tMRiver = 0xC0     // 1100 0000     // C0 Major River + Tundra
+                    //    tTundra = 0x00,    0000 0000,    00 Tundra
+                    //    tDesert = 0x01,    0000 0001,    01 Desert
+                    //    tPlains = 0x02,    0000 0010,    02 Plains
+                    //    tPraire = 0x03,    0000 0011,    03 Praire
+                    //    tGrass = 0x04,     0000 0100,    04 Grassland
+                    //    tSavan = 0x05,     0000 0101,    05 Savannah
+                    //    tMarsh = 0x06,     0000 0110,    06 Marsh
+                    //    tSwamp = 0x07,     0000 0111,    07 Swamp
+                    //    tForest = 0x08,    0000 1000,    08 Forest
+                    //    tHill = 0x20,      0010 0000,    20 Hill + Tundra
+                    //    tRiver = 0x40,     0100 0000,    40 River + Tundra
+                    //    tMount = 0xA0,     1010 0000,    A0 Mountain + Tundra
+                    //    tMRiver = 0xC0     1100 0000     C0 Major River + Tundra
                     else
                     {
                         if (((TerrainType)savFileArr[coordOnTerrainMap] & TerrainType.tSwamp) == TerrainType.tSwamp)
